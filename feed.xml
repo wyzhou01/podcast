@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Sat, 28 Nov 2026 21:06:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:06:25 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 智能体与科研工具新进展</title>
+      <description>本期聚焦 AI 从聊天助手走向真实任务的最新进展：智能体开始学习重映射实体控制，并通过远程桌面操作电脑与开发板；MIT 团队利用小模型加速模拟芯片设计，Kimi 则推出面向科研人员的高额 API 额度。此外还将关注七 KB Lisp 虚拟机、Typeflux 独立开发实践，以及 RSA 潜在突破带来的安全影响。</description>
+      <pubDate>Sun, 29 Nov 2026 21:06:06 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1795986366-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 从聊天助手走向真实任务的最新进展：智能体开始学习重映射实体控制，并通过远程桌面操作电脑与开发板；MIT 团队利用小模型加速模拟芯片设计，Kimi 则推出面向科研人员的高额 API 额度。此外还将关注七 KB Lisp 虚拟机、Typeflux 独立开发实践，以及 RSA 潜在突破带来的安全影响。</itunes:summary>
+      <itunes:duration>00:05:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261129/episode-20261129-f1044a.mp3" length="4952024" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI从省成本走向重塑工作流</title>
       <description>本期关注 AI 工具与产业应用的新变化：Gemini 智能体额度消耗、Agora 开源聊天客户端、ChatGPT 与 Keynote 协作绘图，以及 TangiMap 动态重映射实体控件。科研侧看 Kimi for Science 的免费额度和 SLIC 小模型芯片设计方法，并追踪前沿实验室可能发现 RSA 弱点的消息，兼顾开发实践、产品机会与安全风险。</description>
