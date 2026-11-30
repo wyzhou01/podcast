@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Sun, 29 Nov 2026 21:06:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:05:57 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI智能体开始进入真实工作流</title>
+      <description>本期聚焦AI智能体与开发者工具的最新进展：实体控件可以被智能体重映射，多工具推理开始借助缓存淘汰降低延迟，蛋白结构模型也在探索更低成本的计算路径。同时覆盖合成数据质检、时序异常检测和社区协作训练等方向，为产品经理、独立开发者与技术博主提供可落地的观察清单。</description>
+      <pubDate>Mon, 30 Nov 2026 21:05:37 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796072737-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦AI智能体与开发者工具的最新进展：实体控件可以被智能体重映射，多工具推理开始借助缓存淘汰降低延迟，蛋白结构模型也在探索更低成本的计算路径。同时覆盖合成数据质检、时序异常检测和社区协作训练等方向，为产品经理、独立开发者与技术博主提供可落地的观察清单。</itunes:summary>
+      <itunes:duration>00:05:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261130/episode-20261130-49de33.mp3" length="5145957" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI 智能体与科研工具新进展</title>
       <description>本期聚焦 AI 从聊天助手走向真实任务的最新进展：智能体开始学习重映射实体控制，并通过远程桌面操作电脑与开发板；MIT 团队利用小模型加速模拟芯片设计，Kimi 则推出面向科研人员的高额 API 额度。此外还将关注七 KB Lisp 虚拟机、Typeflux 独立开发实践，以及 RSA 潜在突破带来的安全影响。</description>
