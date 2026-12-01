@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Mon, 30 Nov 2026 21:05:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:03:28 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>模型能力、架构与成本的新选择</title>
+      <description>本期关注 AI 从模型到生产系统的最新进展：CellGemma 如何加速细胞研究，NL2Repo-Pro 如何评测整仓库开发，激活探针如何监测模型内部状态，以及分层路由和提示缓存怎样控制智能体成本。同时介绍开源 AI 网关 GoModel，为多模型产品提供更灵活的接入与调度方案。</description>
+      <pubDate>Tue, 01 Dec 2026 21:03:09 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796158989</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期关注 AI 从模型到生产系统的最新进展：CellGemma 如何加速细胞研究，NL2Repo-Pro 如何评测整仓库开发，激活探针如何监测模型内部状态，以及分层路由和提示缓存怎样控制智能体成本。同时介绍开源 AI 网关 GoModel，为多模型产品提供更灵活的接入与调度方案。</itunes:summary>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261201/episode-20261201-bebd42.mp3" length="4628524" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI智能体开始进入真实工作流</title>
       <description>本期聚焦AI智能体与开发者工具的最新进展：实体控件可以被智能体重映射，多工具推理开始借助缓存淘汰降低延迟，蛋白结构模型也在探索更低成本的计算路径。同时覆盖合成数据质检、时序异常检测和社区协作训练等方向，为产品经理、独立开发者与技术博主提供可落地的观察清单。</description>
