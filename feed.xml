@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Wed, 02 Dec 2026 21:05:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:03:20 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>从实体交互到量子注意力</title>
+      <description>本期关注 AI 从模型架构走向真实世界的新路径：智能体重塑实体控件，小模型参与模拟芯片设计，研究者则揭示解码器可识别性、形式化验证漏洞与量子测量的线性注意力潜力。同时分享分布式推理网络思路和 42 个开源项目，为产品设计、模型部署与开发选型提供参考。</description>
+      <pubDate>Thu, 03 Dec 2026 21:03:00 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796331780</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期关注 AI 从模型架构走向真实世界的新路径：智能体重塑实体控件，小模型参与模拟芯片设计，研究者则揭示解码器可识别性、形式化验证漏洞与量子测量的线性注意力潜力。同时分享分布式推理网络思路和 42 个开源项目，为产品设计、模型部署与开发选型提供参考。</itunes:summary>
+      <itunes:duration>00:04:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261203/episode-20261203-bd525c.mp3" length="4748060" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI智能体加速与推理新解法</title>
       <description>本期关注AI智能体与推理系统的七项新进展：多轮蒸馏降低训练成本，前缀回放与推测解码提升效率，主动计算让智能体提前准备任务。同时，介绍磁盘级向量检索、实体设备交互、模拟芯片设计，以及一个影响形式化数学研究的新反例。</description>
