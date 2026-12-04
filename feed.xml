@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 21:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:05:45 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI代理可靠性与小模型突围</title>
+      <description>本期关注AI代理从演示走向生产的关键挑战：如何识别旧式越狱、修复虚假成功，并在真实公司流程中可靠协作。同时，腾讯和MIT团队分别探索技能化平台管理、垂直小模型训练与智能硬件交互，为产品经理和开发者提供可落地的架构参考。</description>
+      <pubDate>Fri, 04 Dec 2026 21:05:25 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796418325-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期关注AI代理从演示走向生产的关键挑战：如何识别旧式越狱、修复虚假成功，并在真实公司流程中可靠协作。同时，腾讯和MIT团队分别探索技能化平台管理、垂直小模型训练与智能硬件交互，为产品经理和开发者提供可落地的架构参考。</itunes:summary>
+      <itunes:duration>00:05:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261204/episode-20261204-b6c118.mp3" length="5045647" type="audio/mpeg"/>
+    </item>
     <item>
       <title>从实体交互到量子注意力</title>
       <description>本期关注 AI 从模型架构走向真实世界的新路径：智能体重塑实体控件，小模型参与模拟芯片设计，研究者则揭示解码器可识别性、形式化验证漏洞与量子测量的线性注意力潜力。同时分享分布式推理网络思路和 42 个开源项目，为产品设计、模型部署与开发选型提供参考。</description>
