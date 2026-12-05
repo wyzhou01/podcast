@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:05:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:05:54 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 代理深入代码与现实世界</title>
+      <description>本期聚焦 AI 从聊天工具走向复杂执行系统的最新进展：Mistral 推出面向大型代码库的编程代理，研究者显著降低视频世界模型训练成本，并揭示水印与幻觉检测之间的冲突。此外，扩散模型缓存、小模型芯片设计、可重映射实体控件和机器人失败预测，也展示了 AI 在成本、交互与安全方面的新突破。</description>
+      <pubDate>Sat, 05 Dec 2026 21:05:35 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796504735-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 从聊天工具走向复杂执行系统的最新进展：Mistral 推出面向大型代码库的编程代理，研究者显著降低视频世界模型训练成本，并揭示水印与幻觉检测之间的冲突。此外，扩散模型缓存、小模型芯片设计、可重映射实体控件和机器人失败预测，也展示了 AI 在成本、交互与安全方面的新突破。</itunes:summary>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261205/episode-20261205-c5e32b.mp3" length="5016390" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI代理可靠性与小模型突围</title>
       <description>本期关注AI代理从演示走向生产的关键挑战：如何识别旧式越狱、修复虚假成功，并在真实公司流程中可靠协作。同时，腾讯和MIT团队分别探索技能化平台管理、垂直小模型训练与智能硬件交互，为产品经理和开发者提供可落地的架构参考。</description>
