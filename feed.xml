@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Sun, 06 Dec 2026 21:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:06:27 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 代理、小模型与订阅商业账</title>
+      <description>本期聚焦 AI 从模型竞赛走向工程落地与商业验证：MoE 路由如何省钱，小模型如何辅助芯片设计，智能体如何自动改进工作流。同时关注密码学安全、开放模型的数学突破，以及生成式 AI 订阅留存偏低的现实信号，为开发者和产品经理提供可执行的方向。</description>
+      <pubDate>Mon, 07 Dec 2026 21:06:08 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796677568-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 从模型竞赛走向工程落地与商业验证：MoE 路由如何省钱，小模型如何辅助芯片设计，智能体如何自动改进工作流。同时关注密码学安全、开放模型的数学突破，以及生成式 AI 订阅留存偏低的现实信号，为开发者和产品经理提供可执行的方向。</itunes:summary>
+      <itunes:duration>00:05:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261207/episode-20261207-1c0b5f.mp3" length="4817859" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI代理走向开发与硬件工作流</title>
       <description>本期关注AI代理如何进入真实开发环境：从Gemini API支持会话中途修改系统指令，到云端AI工作站替代本地终端，再到TangiMap让智能体重映射实体控制器。同时解读小模型辅助模拟芯片设计、MiniMax M4国产算力实践，以及AI发现密码学底层弱点背后的安全影响。</description>
