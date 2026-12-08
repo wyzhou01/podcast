@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Mon, 07 Dec 2026 21:06:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:10:14 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>智能体加速与交互新突破</title>
+      <description>本期聚焦 AI 模型从实验室走向实用产品的关键进展：谷歌发布 Nano Banana 3，Copilot Fusion 宣称以三分之一成本登顶编程代理榜；MIT 展示可重配实体控件的 TangiMap。与此同时，TraceGate、EdgeTal 与 SPIRIT 分别推进代理可靠性、端侧隐私和推理加速，并揭示视频世界模型在旋转状态追踪上的局限。</description>
+      <pubDate>Tue, 08 Dec 2026 21:09:54 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796764195</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 模型从实验室走向实用产品的关键进展：谷歌发布 Nano Banana 3，Copilot Fusion 宣称以三分之一成本登顶编程代理榜；MIT 展示可重配实体控件的 TangiMap。与此同时，TraceGate、EdgeTal 与 SPIRIT 分别推进代理可靠性、端侧隐私和推理加速，并揭示视频世界模型在旋转状态追踪上的局限。</itunes:summary>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261208/episode-20261208-a94fd6.mp3" length="4636047" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI 代理、小模型与订阅商业账</title>
       <description>本期聚焦 AI 从模型竞赛走向工程落地与商业验证：MoE 路由如何省钱，小模型如何辅助芯片设计，智能体如何自动改进工作流。同时关注密码学安全、开放模型的数学突破，以及生成式 AI 订阅留存偏低的现实信号，为开发者和产品经理提供可执行的方向。</description>
