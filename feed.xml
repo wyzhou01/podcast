@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Tue, 08 Dec 2026 21:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:03:22 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>智能体降本与AI安全新变量</title>
+      <description>本期聚焦智能体进入大规模生产后的成本、基建与安全变化：单点替换小模型和智能内存架构有望降低推理延迟与费用；Nano Banana 3把生图竞争推向精细编辑。与此同时，Token消耗激增、智能体犯罪指控以及AI发现密码学弱点，提醒开发者重新审视模型编排、风险干预和合规边界。</description>
+      <pubDate>Wed, 09 Dec 2026 21:03:03 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1796850183-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦智能体进入大规模生产后的成本、基建与安全变化：单点替换小模型和智能内存架构有望降低推理延迟与费用；Nano Banana 3把生图竞争推向精细编辑。与此同时，Token消耗激增、智能体犯罪指控以及AI发现密码学弱点，提醒开发者重新审视模型编排、风险干预和合规边界。</itunes:summary>
+      <itunes:duration>00:04:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261209/episode-20261209-bad8f5.mp3" length="4771466" type="audio/mpeg"/>
+    </item>
     <item>
       <title>智能体加速与交互新突破</title>
       <description>本期聚焦 AI 模型从实验室走向实用产品的关键进展：谷歌发布 Nano Banana 3，Copilot Fusion 宣称以三分之一成本登顶编程代理榜；MIT 展示可重配实体控件的 TangiMap。与此同时，TraceGate、EdgeTal 与 SPIRIT 分别推进代理可靠性、端侧隐私和推理加速，并揭示视频世界模型在旋转状态追踪上的局限。</description>
