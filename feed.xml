@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Thu, 10 Dec 2026 21:06:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:07:00 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>多模态模型与智能体可靠性新进展</title>
+      <description>本期聚焦 GPT-6.3 Astra 的多模态升级，以及智能体记忆、工具调用和音频安全等可靠性进展。研究显示，模型能力提升之外，工具注册表无法消除调用幻觉，语音模型还会受措辞与声学扰动影响；工程团队需要同步建设执行层校验、安全评测和基准去污染机制。</description>
+      <pubDate>Fri, 11 Dec 2026 21:06:41 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797023202</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 GPT-6.3 Astra 的多模态升级，以及智能体记忆、工具调用和音频安全等可靠性进展。研究显示，模型能力提升之外，工具注册表无法消除调用幻觉，语音模型还会受措辞与声学扰动影响；工程团队需要同步建设执行层校验、安全评测和基准去污染机制。</itunes:summary>
+      <itunes:duration>00:05:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261211/episode-20261211-f74e1d.mp3" length="5140942" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI 推理效率与智能体新拐点</title>
       <description>本期聚焦 AI 从聊天工具走向大规模执行系统后的效率、责任与商业变化：异步注意力如何缓解长上下文瓶颈，AlgoPilot 如何为模型选择推理策略，以及人类签署机制对编码 Agent 的重要性。同时关注医疗 AI 偏见、量子计算对加密安全的长期影响、智能体 Token 消耗增长，以及多模型生图平台的轻量化创业机会。</description>
