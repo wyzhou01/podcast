@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Fri, 11 Dec 2026 21:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:05:24 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 模型竞赛走向策略与执行</title>
+      <description>本期关注 GPT-6.3 Astra 的能力与额度变化、Windows 高危漏洞的紧急修复，以及 AlgoPilot、低资源语音调优、智能体自动训练模型和点轨迹视频编辑等进展。同时分享一个可增强 Hacker News 阅读体验的浏览器工具，帮产品经理、独立开发者与技术博主把握模型竞争和工作流自动化的新动向。</description>
+      <pubDate>Sat, 12 Dec 2026 21:05:06 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797109506-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期关注 GPT-6.3 Astra 的能力与额度变化、Windows 高危漏洞的紧急修复，以及 AlgoPilot、低资源语音调优、智能体自动训练模型和点轨迹视频编辑等进展。同时分享一个可增强 Hacker News 阅读体验的浏览器工具，帮产品经理、独立开发者与技术博主把握模型竞争和工作流自动化的新动向。</itunes:summary>
+      <itunes:duration>00:04:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261212/episode-20261212-914323.mp3" length="4707936" type="audio/mpeg"/>
+    </item>
     <item>
       <title>多模态模型与智能体可靠性新进展</title>
       <description>本期聚焦 GPT-6.3 Astra 的多模态升级，以及智能体记忆、工具调用和音频安全等可靠性进展。研究显示，模型能力提升之外，工具注册表无法消除调用幻觉，语音模型还会受措辞与声学扰动影响；工程团队需要同步建设执行层校验、安全评测和基准去污染机制。</description>
