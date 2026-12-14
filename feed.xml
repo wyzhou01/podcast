@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:05:50 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>智能体选工具与记忆优化新进展</title>
+      <description>本期聚焦大模型智能体的实用可靠性：如何减少工具选择中的位置偏差，校准 MCP 工具上下文，以及通过统一记忆、动态 KV 缓存和推测解码降低长期交互与推理成本。同时关注开放模型后训练栈和 AlgoPilot 策略调度，为开发者与产品经理提供可落地的技术线索。</description>
+      <pubDate>Mon, 14 Dec 2026 21:05:30 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797282330</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦大模型智能体的实用可靠性：如何减少工具选择中的位置偏差，校准 MCP 工具上下文，以及通过统一记忆、动态 KV 缓存和推测解码降低长期交互与推理成本。同时关注开放模型后训练栈和 AlgoPilot 策略调度，为开发者与产品经理提供可落地的技术线索。</itunes:summary>
+      <itunes:duration>00:05:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261214/episode-20261214-54ede6.mp3" length="4932798" type="audio/mpeg"/>
+    </item>
     <item>
       <title>开放模型监管与AI工具新变局</title>
       <description>本期聚焦开放权重模型监管、AI生成内容激增、模型竞赛与开发工具变化。还会解读GEO内容结构、Kivio本地Agent工作台，以及OpenAI通过Lean验证的扩展黎曼猜想证明，帮助产品经理、独立开发者和技术博主把握可落地的新趋势。</description>
