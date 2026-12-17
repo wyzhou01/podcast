@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:32:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:32:50 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>智能体提速、上下文与AI产品新信号</title>
+      <description>本期聚焦智能体效率与产品落地：新方法用回溯奖励训练多轮任务，提示缓存被视为独立上下文类别，零熵推测解码瞄准推理加速。同时关注AlgoPilot的策略选择、纯布尔模型探索，以及Gemini决策模型和专业软件AI开关带来的产品信号。</description>
+      <pubDate>Thu, 17 Dec 2026 23:32:31 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797550351-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦智能体效率与产品落地：新方法用回溯奖励训练多轮任务，提示缓存被视为独立上下文类别，零熵推测解码瞄准推理加速。同时关注AlgoPilot的策略选择、纯布尔模型探索，以及Gemini决策模型和专业软件AI开关带来的产品信号。</itunes:summary>
+      <itunes:duration>00:04:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261217/episode-20261217-04500e.mp3" length="4740955" type="audio/mpeg"/>
+    </item>
     <item>
       <title>从实时双工到可审计智能体</title>
       <description>本期关注语音模型、智能体工程与安全研究：Gemini Live 推进实时双工交互，AlgoPilot 让模型选择合适求解策略；多篇研究分别探索机械设计闭环验证、潜暗示风险、权重压缩、操作能力评测与技能沉淀，为开发者和产品经理提供落地启发。</description>
