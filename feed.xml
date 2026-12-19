@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Thu, 17 Dec 2026 23:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:32:35 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 智能体走向专业工作流</title>
+      <description>本期聚焦 AI 从聊天走向专业任务的能力升级：离散扩散改善并行生成，可执行注释增强模型可解释性，视频剪辑基准与 AlgoPilot 则推动智能体完成复杂工作流。同时关注端侧视频世界模型、可微物理仿真的效率突破，以及生物代码拒答所暴露的安全策略边界。</description>
+      <pubDate>Sat, 19 Dec 2026 23:32:16 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797723136-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 从聊天走向专业任务的能力升级：离散扩散改善并行生成，可执行注释增强模型可解释性，视频剪辑基准与 AlgoPilot 则推动智能体完成复杂工作流。同时关注端侧视频世界模型、可微物理仿真的效率突破，以及生物代码拒答所暴露的安全策略边界。</itunes:summary>
+      <itunes:duration>00:04:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261219/episode-20261219-624fc7.mp3" length="4751404" type="audio/mpeg"/>
+    </item>
     <item>
       <title>智能体提速、上下文与AI产品新信号</title>
       <description>本期聚焦智能体效率与产品落地：新方法用回溯奖励训练多轮任务，提示缓存被视为独立上下文类别，零熵推测解码瞄准推理加速。同时关注AlgoPilot的策略选择、纯布尔模型探索，以及Gemini决策模型和专业软件AI开关带来的产品信号。</description>
