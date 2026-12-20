@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Sat, 19 Dec 2026 23:32:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:32:36 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>AI 模型推理与工具选型新观察</title>
+      <description>本期聚焦 AI 从模型竞赛走向真实应用：MIT 用 AlgoPilot 教模型选择解题策略，Gemini 继续优化价格与速度，OpenAI 宣称攻克 BSD 秩猜想。同时关注高校科研访问变化、ChatGPT 电话与硬件动向，以及三大模型跨语言迁移和代理编程工具切换的开发者实测。</description>
+      <pubDate>Sun, 20 Dec 2026 23:32:17 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1797809538-AI</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 从模型竞赛走向真实应用：MIT 用 AlgoPilot 教模型选择解题策略，Gemini 继续优化价格与速度，OpenAI 宣称攻克 BSD 秩猜想。同时关注高校科研访问变化、ChatGPT 电话与硬件动向，以及三大模型跨语言迁移和代理编程工具切换的开发者实测。</itunes:summary>
+      <itunes:duration>00:05:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261220/episode-20261220-4ccacd.mp3" length="5455247" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI 智能体走向专业工作流</title>
       <description>本期聚焦 AI 从聊天走向专业任务的能力升级：离散扩散改善并行生成，可执行注释增强模型可解释性，视频剪辑基准与 AlgoPilot 则推动智能体完成复杂工作流。同时关注端侧视频世界模型、可微物理仿真的效率突破，以及生物代码拒答所暴露的安全策略边界。</description>
