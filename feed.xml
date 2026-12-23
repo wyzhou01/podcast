@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Tue, 22 Dec 2026 23:32:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:32:43 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>智能体开始进入真实工作流</title>
+      <description>本期聚焦 AI 智能体从聊天窗口走向真实任务：Anthropic 探索多智能体公司协作，开源项目让智能体实时操作电脑，AlgoPilot 为模型自动选择解题策略。还将关注金融场景的提示注入、本地多智能体内存优化、PyTorch 动态形状加速，以及科学智能体重建衍射数据的进展。</description>
+      <pubDate>Wed, 23 Dec 2026 23:32:24 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1798068744</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦 AI 智能体从聊天窗口走向真实任务：Anthropic 探索多智能体公司协作，开源项目让智能体实时操作电脑，AlgoPilot 为模型自动选择解题策略。还将关注金融场景的提示注入、本地多智能体内存优化、PyTorch 动态形状加速，以及科学智能体重建衍射数据的进展。</itunes:summary>
+      <itunes:duration>00:05:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261223/episode-20261223-8913d9.mp3" length="5086607" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Agent评测与世界模型新进展</title>
       <description>本期聚焦 AI 代理与基础模型研究：演示生成基准如何衡量真实办公价值，统一转移表征怎样改善世界模型，文本驱动蛋白定位、自然梯度微调和算法策略选择又带来哪些新能力。同时关注 OpenAI 安全案例更新，解读模型能力提升后，厂商与企业建立可信评估体系的重要性。</description>
