@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <copyright>© 2026 每日科技热点速报</copyright>
     <description>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 23:33:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:33:22 +0000</lastBuildDate>
     <generator>tm-podcast-publisher/1.0</generator>
     <itunes:author>每日科技热点速报组</itunes:author>
     <itunes:summary>每天 7 分钟，速览 AI 与科技领域的重要新闻、开源动态与学术进展。内容由 AI 辅助整理，仅供参考。</itunes:summary>
@@ -20,6 +20,17 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:image href="https://wyzhou01.github.io/podcast/cover.jpg"/>
+    <item>
+      <title>大模型策略、成本与可信度新进展</title>
+      <description>本期聚焦大模型从能力展示走向可验证工程化：MIT 用 AlgoPilot 引导模型选择解题策略，BV-SALA 核验降本收益，PeerEval 改善模型排名；红队框架、端侧记忆、线性注意力证明与可解释决策树，则分别补足安全、隐私、效率和透明度。</description>
+      <pubDate>Fri, 25 Dec 2026 23:33:03 +0000</pubDate>
+      <guid isPermaLink="false">podcast-1798241583</guid>
+      <itunes:author>每日科技热点速报组</itunes:author>
+      <itunes:summary>本期聚焦大模型从能力展示走向可验证工程化：MIT 用 AlgoPilot 引导模型选择解题策略，BV-SALA 核验降本收益，PeerEval 改善模型排名；红队框架、端侧记忆、线性注意力证明与可解释决策树，则分别补足安全、隐私、效率和透明度。</itunes:summary>
+      <itunes:duration>00:05:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/wyzhou01/podcast/releases/download/v20261225/episode-20261225-d0782a.mp3" length="4869268" type="audio/mpeg"/>
+    </item>
     <item>
       <title>AI代理边界与真实生产力</title>
       <description>本期聚焦AI代理在实际工作中的能力与边界：Codex为何拒绝原创音乐，严格安全护栏如何影响科研，国产物理AI如何加速仿真，以及面向真实生产系统的新基准。与此同时 AlgoPilot、决策助手与算法定价研究，分别提供策略路由、产品设计及合规治理的新思路。</description>
